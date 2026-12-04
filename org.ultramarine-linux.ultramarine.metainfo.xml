@@ -4,7 +4,7 @@
   <name>Ultramarine Linux</name>
   <summary>Ultramarine is a modern operating system that supports your workflow with the hardware and tools you already love.</summary>
   <description>
-    <p>Ultramarine Linux is a Fedora-based Linux distribution designed to stay out of your way and be easy to use. All editions come with several tweaks preapplied to make initial setup and daily usage seamless.</p>
+    <p>Ultramarine is a modern operating system that supports your workflow with the hardware and tools you already love, for work, school, and play. However you use your system, we have you covered with tweaks and tools to make things run more seamlessly out of the box.</p>
   </description>
   <url type="homepage">https://ultramarine-linux.org/</url>
   <metadata_license>MIT</metadata_license>
@@ -13,6 +13,11 @@
     <release version="rawhide" type="snapshot" date="" date_eol="">
       <description>
         <p>This is the current version for Rawhide, which is a continuous rolling development branch. No releases are ever made directly from Rawhide, and it never freezes. There is no guarantee of stability. Rawhide is intended for initial testing of the very latest code under active development.</p>
+      </description>
+    </release>
+    <release version="45" type="stable" date="2026-12-02" date_eol="2027-12-08">
+      <description>
+        <p>https://blog.fyralabs.com/ultramarine-45-released/</p>
       </description>
     </release>
     <release version="44" type="stable" date="2025-07-02" date_eol="2027-06-2">
